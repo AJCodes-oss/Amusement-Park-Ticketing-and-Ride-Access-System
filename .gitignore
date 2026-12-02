@@ -1,0 +1,4 @@
+out/
+parkdata.ser
+*.class
+.vscode/
